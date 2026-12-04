@@ -73,3 +73,4 @@ resource "aws_instance" "frontend_private_instance02" {
 #     environment = "${var.frontend_environment}"
 #   }
 # }
+

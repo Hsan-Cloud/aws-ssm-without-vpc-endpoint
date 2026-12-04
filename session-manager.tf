@@ -214,3 +214,4 @@ resource "aws_vpc_security_group_egress_rule" "session_manager_all_egress" {
 #     environment = var.frontend_environment
 #   }
 # }
+

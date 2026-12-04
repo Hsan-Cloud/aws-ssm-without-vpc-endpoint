@@ -215,3 +215,4 @@ resource "aws_route_table_association" "frontend_private_subnet03_association" {
   subnet_id      = aws_subnet.frontend_private_subnet03.id
   route_table_id = aws_route_table.frontend_private_rtb03.id
 }
+

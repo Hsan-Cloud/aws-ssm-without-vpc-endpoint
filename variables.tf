@@ -36,3 +36,4 @@ variable "fe_instance_type" {
   description = "Specifies the AWS instance type."
   default     = "t3.micro"
 }
+

@@ -35,3 +35,4 @@ output "session_manager_commands" {
     # instance03 = "aws ssm start-session --target ${aws_instance.frontend_private_instance03.id}"
   }
 }
+
